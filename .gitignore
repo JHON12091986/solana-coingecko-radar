@@ -1,0 +1,24 @@
+﻿# Solana Long-Tail Alpha Radar
+
+Real-time **Solana ecosystem liquidity anomaly, volume velocity, and long-tail opportunity scanner** built with **Python + FastAPI** and powered by the **CoinGecko Analyst API**.
+
+## Features
+- **Long-Tail Alpha Score (0-100):** Ranks Solana tokens by Volume-to-Market-Cap velocity, micro/mid-cap liquidity surges, and multi-timeframe momentum (1h, 24h, 7d).
+- **Actionable Signal Tagging:** Flags VOLUME SURGE, LONG-TAIL GEM, BREAKOUT MOMENTUM, CAPITULATION / REVERSAL, and EXTREME TURNOVER / WASH WATCH.
+- **Endpoints & Exports:** Dashboard at \/\, JSON radar at \/api/radar\, AI agent brief at \/api/alpha-brief\, CSV export at \/api/export.csv\, and OpenAPI docs at \/docs\.
+
+## Local Run
+\\\ash
+pip install -r requirements.txt
+uvicorn radar:app --reload
+\\\
+"@ | Set-Content -Path "README.md" -Encoding UTF8
+
+# 4. Asegurar .gitignore antes de inicializar Git
+@"
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
